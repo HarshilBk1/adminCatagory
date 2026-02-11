@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OTP</title>
+</head>
+<body>
+    
+    <form action="/verify-otp" method="POST">
+    <input type="hidden" name="email" value="<%= email %>">
+
+    <input type="text" name="otp" placeholder="Enter OTP" required>
+    <button type="submit">Verify OTP</button>
+
+    <% if (typeof message !== "undefined") { %>
+        <p style="color:red"><%= message %></p>
+    <% } %>
+</form>
+
+</body>
+</html>
